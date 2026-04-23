@@ -1,0 +1,3 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+$finish called at time : 60200 ns : File "D:/Projects/Vivado/Radar_SoC_Project/radar_soc_proj/radar_soc_proj.srcs/sim_1/new/tb_radar_system.v" Line 50

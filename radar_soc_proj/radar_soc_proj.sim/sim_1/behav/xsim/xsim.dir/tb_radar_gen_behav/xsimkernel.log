@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_radar_gen_behav/xsimk.exe -simmode gui -wdb tb_radar_gen_behav.wdb -simrunnum 0 -socket 57160
+Design successfully loaded
+Design Loading Memory Usage: 7108 KB (Peak: 7108 KB)
+Design Loading CPU Usage: 0 ms
+Simulation completed
+Simulation Memory Usage: 15720 KB (Peak: 15720 KB)
+Simulation CPU Usage: 1327 ms

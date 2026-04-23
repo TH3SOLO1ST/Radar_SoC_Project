@@ -1,0 +1,22 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../radar_soc_proj.srcs/sources_1/new/radar_gen.v" \
+"../../../../radar_soc_proj.srcs/sources_1/new/matrix_transpose.v" \
+"../../../../radar_soc_proj.srcs/sources_1/new/mag_calc.v" \
+"../../../../radar_soc_proj.srcs/sources_1/new/cfar_detector.v" \
+"../../../../radar_soc_proj.ip_user_files/bd/radar_system/ip/radar_system_radar_gen_0_0/sim/radar_system_radar_gen_0_0.v" \
+"../../../../radar_soc_proj.ip_user_files/bd/radar_system/ip/radar_system_xlconstant_0_0/sim/radar_system_xlconstant_0_0.v" \
+"../../../../radar_soc_proj.ip_user_files/bd/radar_system/ip/radar_system_xlconstant_1_0/sim/radar_system_xlconstant_1_0.v" \
+"../../../../radar_soc_proj.ip_user_files/bd/radar_system/sim/radar_system.v" \
+"../../../../radar_soc_proj.ip_user_files/bd/radar_system/ip/radar_system_matrix_transpose_0_0/sim/radar_system_matrix_transpose_0_0.v" \
+"../../../../radar_soc_proj.ip_user_files/bd/radar_system/ip/radar_system_mag_calc_0_0/sim/radar_system_mag_calc_0_0.v" \
+"../../../../radar_soc_proj.ip_user_files/bd/radar_system/ip/radar_system_cfar_detector_0_0/sim/radar_system_cfar_detector_0_0.v" \
+"../../../../radar_soc_proj.ip_user_files/bd/radar_system/ip/radar_system_xlconstant_2_0/sim/radar_system_xlconstant_2_0.v" \
+"../../../../radar_soc_proj.gen/sources_1/bd/radar_system/hdl/radar_system_wrapper.v" \
+"../../../../radar_soc_proj.srcs/sim_1/new/tb_radar_system.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Nov 24 22:32:34 2025
+# Process ID: 14476
+# Current directory: D:/Projects/Vivado/Radar_SoC_Project/radar_soc_proj/radar_soc_proj.runs/radar_system_axi_dma_0_0_synth_1
+# Command line: vivado.exe -log radar_system_axi_dma_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source radar_system_axi_dma_0_0.tcl
+# Log file: D:/Projects/Vivado/Radar_SoC_Project/radar_soc_proj/radar_soc_proj.runs/radar_system_axi_dma_0_0_synth_1/radar_system_axi_dma_0_0.vds
+# Journal file: D:/Projects/Vivado/Radar_SoC_Project/radar_soc_proj/radar_soc_proj.runs/radar_system_axi_dma_0_0_synth_1\vivado.jou
+#-----------------------------------------------------------
+source radar_system_axi_dma_0_0.tcl -notrace
